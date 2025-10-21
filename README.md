@@ -51,9 +51,10 @@ I use creativity, persistence, and technical expertise to simulate real-world at
 
 ## 🌐 Connect with Me  
 
-[![LinkedIn](https://www.linkedin.com/in/yayah-kamara-492615370/)
-[![HackTheBox](Yayah70)](https://www.hackthebox.com/)  
-[![TryHackMe](https://tryhackme.com/p/Yayah70)  
+[![LinkedIn Badge](https://img.shields.io/badge/-Yaya%20Kamara-blue?logo=Linkedin&logoColor=white)](https://www.linkedin.com/in/yayah-kamara-492615370/)
+[![HackTheBox Badge](https://img.shields.io/badge/-HackTheBox-black?logo=hackthebox&logoColor=green)](https://www.hackthebox.com/)
+[![TryHackMe Badge](https://img.shields.io/badge/-TryHackMe-darkred?logo=tryhackme&logoColor=white)](https://tryhackme.com/p/Yayah70)
+
 
 ---
 
