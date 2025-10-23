@@ -10,7 +10,9 @@ I use creativity, persistence, and technical expertise to simulate real-world at
 - **Python programming**  
 - **Machine Learning in Security**  
 - **Offensive Security Operations**  
-- **Penetration Testing (Web, Network, Cloud, AD)**  
+- **Penetration Testing (Web, Network, Cloud, AD)**
+- **Ethical Hacking**
+- Defensive Security**
 
 ---
 
@@ -21,7 +23,13 @@ I use creativity, persistence, and technical expertise to simulate real-world at
 - Penetration Testing (Web, Mobile, Cloud, Network)  
 - Exploit Development & Reverse Engineering  
 - Active Directory Attacks & Lateral Movement  
-- Social Engineering & Phishing Campaigns  
+- Social Engineering & Phishing Campaigns
+
+### Defensive Security
+- Protect Digital System
+- Security Network
+- Protect yourself from the internet
+- Protect all personal information and data on the internet. 
 
 ### 🧰 Tools & Frameworks  
 ![Kali Linux](https://img.shields.io/badge/-Kali%20Linux-blue?logo=kalilinux&logoColor=white)  
