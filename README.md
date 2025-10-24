@@ -12,7 +12,7 @@ I use creativity, persistence, and technical expertise to simulate real-world at
 - **Offensive Security Operations**  
 - **Penetration Testing (Web, Network, Cloud, AD)**
 - **Ethical Hacking**
-- Defensive Security**
+- **Defensive Security**
 
 ---
 
